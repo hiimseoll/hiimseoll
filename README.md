@@ -13,8 +13,6 @@ Contact: theseol16@gmail.com
 - [Ambient-Node](https://github.com/Ambient-Node) - face-tracking air circulator (RP2040 motor control)
 - [powerAgent](https://github.com/hiimseoll/powerAgent) - smart plug with MQTT remote control
 
-More: [log.hiimseoll.kr](https://log.hiimseoll.kr)
-
 #### Learning
 - [embedded-qt-applications](https://github.com/hiimseoll/embedded-qt-applications)
 - [rpi4-device-drivers](https://github.com/hiimseoll/rpi4-device-drivers)
